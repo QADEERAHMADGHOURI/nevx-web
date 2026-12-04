@@ -1,0 +1,23 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# Next.js
+/.next/
+/out/
+
+# Local SQLite database & private uploads
+/.data/
+/public/uploads/
+
+# Environment variables & secrets
+.env
+.env*.local
+*.pem
+*.key
+
+# Debug & OS
+npm-debug.log*
+.DS_Store
+Thumbs.db
